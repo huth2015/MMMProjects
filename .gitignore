@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# Spark
+*.crc
+_SUCCESS
+spark-warehouse/
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# Data (raw data usually shouldn't live in git)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db

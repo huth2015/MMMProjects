@@ -1,0 +1,10 @@
+pyspark==3.5.1
+pandas
+numpy
+pymc>=5.10
+pymc-marketing>=0.8
+arviz
+matplotlib
+seaborn
+jupyter
+pyarrow
